@@ -10,19 +10,19 @@ Link  : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2
 
 # Set up
 Extract file Hadoop 2.8.0.tar.gz or Hadoop-2.8.0.zip and place under "C:\Hadoop-2.8.0".<br>
-<image st 1>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-1.jpg)
 
 Set the path HADOOP_HOME Environment variable on windows 10(see Step 1,2,3 and 4 below).<br>
-<image st 2>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-2.jpg)
 
 Set the path JAVA_HOME Environment variable on windows 10(see Step 1,2,3 and 4 below).<br>
-<image st 3>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-3.jpg)
 
 Next we set the Hadoop bin directory path and JAVA bin directory path.<br>
-<img st 4>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-4.jpg)
 
 Check either Java JDK is already installed on your system or not, use "Javac -version" to<br>
-<img st 5>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-5.jpg)
 
 # Configuration
 1.	Edit file C:/Hadoop-2.8.0/etc/hadoop/core-site.xml, paste below xml paragraph and save this file.<br>
@@ -45,7 +45,7 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 3.	Create folder "data" under "C:\Hadoop-2.8.0"<br>
 * Create folder "datanode" under "C:\Hadoop-2.8.0\data" <br>
 * Create folder "namenode" under "C:\Hadoop-2.8.0\data"<br>
-<image conf 1>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/conf-1.jpg)
 
 4.	Edit file C:\Hadoop-2.8.0/etc/hadoop/hdfs-site.xml, paste below xml paragraph and save this file.<br>
 > &lt;configuration&gt;    <br>
@@ -78,20 +78,20 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 
 
 6.	Edit file C:/Hadoop-2.8.0/etc/hadoop/hadoop-env.cmd by closing the command line "JAVA_HOME=%JAVA_HOME%" instead of set "JAVA_HOME=C:\Java\jdk-*.*.*" .<br>
-<img conf 2>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/conf-2.jpg)
 
 # Hadoop Configuration
 1.	Dowload file Hadoop Configuration.zip (Link: https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW10/blob/master/Hadoop%20Configuration.zip)<br>
 2.	Delete file bin on C:\Hadoop-2.8.0\bin, replaced by file bin on file just download (from Hadoop Configuration.zip).<br>
 3.	Open cmd and typing command "hdfs namenode –format" . You will see<br>
-<img conf 3>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/conf-3.jpg)
 
 #Run HADOOP
 1.	 Open cmd and change directory to "C:\Hadoop-2.8.0\sbin" and type "start-all.cmd" to start apache.<br>
-<img run 1>
+
 2.	Make sure these apps are running <br>
 * Hadoop Namenode <br>
 * Hadoop datanode <br>
 * YARN Resourc Manager <br>
 * YARN Node Manager<br>
-<img run2>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/run.jpg)

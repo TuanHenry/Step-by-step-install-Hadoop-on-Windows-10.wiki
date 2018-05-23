@@ -1,10 +1,11 @@
 Welcome to the Step-by-step-install-Hadoop-on-Windows-10 wiki!
 # Prepare: 
+Link file drive: https://drive.google.com/drive/folders/11OiHiXG7TrnVykSHM55BPuJBz6NfzAYr?usp=sharing <br>
 These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit<br>
 1.	Download Hadoop  file hadoop-***.tar.gz  <br>
 Link http://www-eu.apache.org/dist/hadoop/common/ <br>
-Link 2.8.0 : <br>
-Link 2.8.0 (configuartion 1-2-3-4-5: complete):<br>
+Link 2.8.0 : https://drive.google.com/open?id=1GXerpBy5Nhpwv6YWsVIyc-RDY7-rtwyv <br>
+Link 2.8.0 (configuartion 1-2-3-4-5: complete):https://drive.google.com/open?id=1myt-pUUXE8vO4X4lcwdVif25NvuuvNf0<br>
 2.	Install Java JDK 1.8.0 or late and install java under "C:\Java"<br>
 Link  : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
@@ -81,7 +82,7 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 ![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/conf-2.jpg)
 
 # Hadoop Configuration
-1.	Dowload file Hadoop Configuration.zip (Link: https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW10/blob/master/Hadoop%20Configuration.zip)<br>
+1.	Dowload file Hadoop Configuration.zip (Link: https://drive.google.com/file/d/1AMqV4F5ybPF4ab4CeK8B3AsjdGtQCdvy/view?usp=sharing )<br>
 2.	Delete file bin on C:\Hadoop-2.8.0\bin, replaced by file bin on file just download (from Hadoop Configuration.zip).<br>
 3.	Open cmd and typing command "hdfs namenode –format" . You will see<br>
 ![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/conf-3.jpg)

@@ -1,7 +1,6 @@
 Welcome to the Step-by-step-install-Hadoop-on-Windows-10 wiki!
 # Prepare: 
 Link file drive: https://drive.google.com/drive/folders/11OiHiXG7TrnVykSHM55BPuJBz6NfzAYr?usp=sharing <br>
-These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit<br>
 1.	Download Hadoop  file hadoop-***.tar.gz  <br>
 Link http://www-eu.apache.org/dist/hadoop/common/ <br>
 Link 2.8.0 : https://drive.google.com/open?id=1GXerpBy5Nhpwv6YWsVIyc-RDY7-rtwyv <br>

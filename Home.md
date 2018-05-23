@@ -5,7 +5,7 @@ These softwares should be prepared to install Hadoop 2.8.0 on window 10 64bit<br
 Link http://www-eu.apache.org/dist/hadoop/common/ <br>
 Link 2.8.0 : <br>
 Link 2.8.0 (configuartion 1-2-3-4-5: complete):<br>
-2.	Install Java JDK 1.8.0 or late and install java under "C:\JAVA"<br>
+2.	Install Java JDK 1.8.0 or late and install java under "C:\Java"<br>
 Link  : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 # Set up

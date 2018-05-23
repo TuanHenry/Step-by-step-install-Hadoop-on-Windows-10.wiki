@@ -26,20 +26,21 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 
 # Configuration
 1.	Edit file C:/Hadoop-2.8.0/etc/hadoop/core-site.xml, paste below xml paragraph and save this file.<br>
-<configuration>    
-<property>        
-<name>fs.defaultFS</name>        
-<value>hdfs://localhost:9000</value>   
- </property>
- </configuration>
+> &lt;configuration&gt;    
+> &emsp; &lt;property&gt;        
+> &emsp;&emsp; &lt;name&gt;fs.defaultFS&lt;/name&gt;        
+> &emsp;&emsp;&lt;value&gt;hdfs://localhost:9000&lt;/value&gt;   
+> &emsp; &lt;/property&gt;<br>
+>  &lt;/configuration&gt; 
 
 2.	Rename "mapred-site.xml.template" to "mapred-site.xml" and edit this file C:/Hadoop2.8.0/etc/hadoop/mapred-site.xml, paste below xml paragraph and save this file.<br>
-<configuration>   
- <property>
- <name>mapreduce.framework.name</name>       
- <value>yarn</value>   
- </property> 
-</configuration>
+> &lt;configuration&gt;   <br>
+> &emsp;&lt;property&gt;<br>
+> &emsp; &emsp; &lt;name&gt;mapreduce.framework.name&lt;/name&gt;   
+> &emsp; &emsp; &lt;value&gt;yarn&lt;/value&gt;   <br>
+>  &emsp;&lt;/property&gt; <br>
+> &lt;/configuration&gt;<br>
+
 
 3.	Create folder "data" under "C:\Hadoop-2.8.0"<br>
 * Create folder "datanode" under "C:\Hadoop-2.8.0\data" <br>
@@ -47,29 +48,34 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 <image conf 1>
 
 4.	Edit file C:\Hadoop-2.8.0/etc/hadoop/hdfs-site.xml, paste below xml paragraph and save this file.<br>
-<configuration>    
-<property>        
-<name>dfs.replication</name>        
-<value>1</value>    
-</property>    
-<property>        
-<name>dfs.namenode.name.dir</name>        
-<value>C:\hadoop-2.8.0\data\namenode</value>    
-</property>    
-<property>       
- <name>dfs.datanode.data.dir</name>        
-<value>C:\hadoop-2.8.0\data\datanode</value>    
-</property> 
-</configuration>
+> &lt;configuration&gt;    <br>
+> &emsp;&lt;property&gt;         <br>
+> &emsp; &emsp;&lt;name&gt;dfs.replication&lt;/name&gt;      
+> &emsp; &emsp;&lt;value&gt;1&lt;/value&gt;     <br>
+> &emsp;&lt;/property&gt;     <br>
+> &emsp;&lt;property&gt;         <br>
+> &emsp; &emsp;&lt;name&gt;dfs.namenode.name.dir&lt;/name&gt;        <br> 
+> &emsp; &emsp;&lt;value&gt;C:\hadoop-2.8.0\data\namenode&lt;/value&gt;     <br>
+> &emsp;&lt;/property&gt;     <br>
+> &emsp;&lt;property&gt;        <br>
+> &emsp; &emsp; &lt;name&gt;dfs.datanode.data.dir&lt;/name&gt;         <br>
+> &emsp; &emsp;&lt;value&gt;C:\hadoop-2.8.0\data\datanode&lt;/value&gt;     <br>
+> &emsp;&lt;/property&gt;  <br>
+> &lt;/configuration&gt; 
+
 
 5.	. Edit file C:/Hadoop-2.8.0/etc/hadoop/yarn-site.xml, paste below xml paragraph and save this file<br>
-<configuration>    
-<property>     
-<name>yarn.nodemanager.aux-services</name>      <value>mapreduce_shuffle</value>   
- </property>   
-<property>        <name>yarn.nodemanager.auxservices.mapreduce.shuffle.class</name>    <value>org.apache.hadoop.mapred.ShuffleHandler</value>   
- </property>
- </configuration>
+> &lt;configuration&gt;    <br>
+> &emsp; &lt;property&gt;     <br>
+> &emsp; &emsp; &lt;name&gt;yarn.nodemanager.aux-services&lt;/name&gt;     
+>  &emsp; &emsp; &lt;value&gt;mapreduce_shuffle&lt;/value&gt;   <br>
+> &emsp;  &lt;/property&gt;   <br>
+> &emsp; &lt;property&gt;    <br>
+> &emsp; &lt;name&gt;yarn.nodemanager.auxservices.mapreduce.shuffle.class&lt;/name&gt;   <br>
+>  &emsp; &lt;value&gt;org.apache.hadoop.mapred.ShuffleHandler&lt;/value&gt;   <br>
+> &emsp;  &lt;/property&gt;<br>
+>  &lt;/configuration&gt;<br>
+
 
 6.	Edit file C:/Hadoop-2.8.0/etc/hadoop/hadoop-env.cmd by closing the command line "JAVA_HOME=%JAVA_HOME%" instead of set "JAVA_HOME=C:\Java\jdk-*.*.*" .<br>
 <img conf 2>

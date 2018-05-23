@@ -16,6 +16,8 @@ Extract file Hadoop 2.8.0.tar.gz or Hadoop-2.8.0.zip and place under "C:\Hadoop-
 Set the path HADOOP_HOME Environment variable on windows 10(see Step 1,2,3 and 4 below).<br>
 ![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-2.jpg)
 
+
+
 Set the path JAVA_HOME Environment variable on windows 10(see Step 1,2,3 and 4 below).<br>
 ![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/st-3.jpg)
 
@@ -87,7 +89,7 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 3.	Open cmd and typing command "hdfs namenode –format" . You will see<br>
 ![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/conf-3.jpg)
 
-#Run HADOOP
+# Run HADOOP
 1.	 Open cmd and change directory to "C:\Hadoop-2.8.0\sbin" and type "start-all.cmd" to start apache.<br>
 
 2.	Make sure these apps are running <br>
@@ -96,3 +98,5 @@ Check either Java JDK is already installed on your system or not, use "Javac -ve
 * YARN Resourc Manager <br>
 * YARN Node Manager<br>
 ![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Windows-10/blob/master/DataHadoopWindows/imagesT/run.jpg)
+
+Video Demo Word Count Program with Map Reduce and Java: https://youtu.be/fsjDcHlhaw4

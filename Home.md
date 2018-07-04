@@ -1,10 +1,10 @@
 Welcome to the Step-by-step-install-Hadoop-on-Windows-10 wiki!
 # Prepare: 
-Link file drive: https://drive.google.com/drive/folders/11OiHiXG7TrnVykSHM55BPuJBz6NfzAYr?usp=sharing <br>
+Link file drive: http://tmearn.com/GI3Pxr3 <br>
 1.	Download Hadoop  file hadoop-***.tar.gz  <br>
-Link http://www-eu.apache.org/dist/hadoop/common/ <br>
-Link 2.8.0 : https://drive.google.com/open?id=1GXerpBy5Nhpwv6YWsVIyc-RDY7-rtwyv <br>
-Link 2.8.0 (configuartion 1-2-3-4-5: complete):https://drive.google.com/open?id=1myt-pUUXE8vO4X4lcwdVif25NvuuvNf0<br>
+Link http://tmearn.com/3yWipXW <br>
+Link 2.8.0 : http://tmearn.com/Oh6h <br>
+Link 2.8.0 (configuartion 1-2-3-4-5: complete):http://tmearn.com/5nsw2o<br>
 2.	Install Java JDK 1.8.0 or late and install java under "C:\Java"<br>
 Link  : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
